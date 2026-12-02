@@ -8,10 +8,7 @@ Merkezi bir sunucuya ihtiyaç duymadan, düğümlerin (peer) doğrudan birbirler
 - **Çoklu Bağlantı Yönetimi:** Çoklu iş parçacığı (Multi-threading) yapısı sayesinde aynı anda birden fazla eş ile iletişim kurabilme.
 
 ## 🛠️ Kullanılan Teknolojiler
-- **Dil:** [Kullandığınız Dil: örn. Python / Java / C#]
+- **Dil:** [ Python ]
 - **Ağ & İletişim:** TCP/UDP Soket Programlama, Multi-threading
 
-## ⚙️ Nasıl Çalıştırılır?
-1. Repoyu bilgisayarınıza klonlayın:
-   ```bash
-   git clone [https://github.com/kullanici-adin/repo-adin.git](https://github.com/kullanici-adin/repo-adin.git)
+
